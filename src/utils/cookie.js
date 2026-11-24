@@ -19,7 +19,7 @@ const getAuthCookieOptions = () => {
   return {
     httpOnly: true,
     secure,
-    sameSite: env.AUTH_COOKIE_SAME_SITE || 'lax',
+    sameSite: env.AUTH_COOKIE_SAME_SITE || (secure ? 'none' : 'lax'),
     domain: env.AUTH_COOKIE_DOMAIN || undefined,
     path: '/',
     maxAge: 7 * 24 * 60 * 60 * 1000, // 7 days in milliseconds

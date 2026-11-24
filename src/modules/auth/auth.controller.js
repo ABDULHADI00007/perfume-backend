@@ -16,7 +16,7 @@ const login = asyncHandler(async (req, res) => {
   // Attach JWT in secure HTTP-only cookie
   res.cookie(cookieName, token, cookieOptions);
 
-  return ApiResponse.success(res, 200, 'Logged in successfully', { user });
+  return ApiResponse.success(res, 200, 'Logged in successfully', { user, token });
 });
 
 /**
