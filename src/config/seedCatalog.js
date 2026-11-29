@@ -35,7 +35,8 @@ const INITIAL_PRODUCTS = [
     name: 'Elite Fusion',
     slug: 'elite-fusion',
     sku: 'SS-EF-MAIN',
-    price: 13500,
+    price: 3000,
+    compareAtPrice: 4000,
     status: 'active',
     brand: 'Soulmate Scents',
     shortDescription: 'Bold, magnetic, and built for the modern leader.',
@@ -50,7 +51,7 @@ const INITIAL_PRODUCTS = [
     },
     scentFamily: ['Woody Amber'],
     variants: [
-      { size: '50ml', price: 13500, sku: 'SS-EF-50', stock: 28, status: 'active' },
+      { size: '50ml', price: 3000, compareAtPrice: 4000, sku: 'SS-EF-50', stock: 28, status: 'active' },
     ],
     images: [{ url: '/images/perfumes/Elite Fusion at Golden Hour.png', isPrimary: true, altText: 'Elite Fusion Extrait de Parfum' }],
     seo: {
@@ -65,7 +66,8 @@ const INITIAL_PRODUCTS = [
     name: 'Crown Legacy',
     slug: 'crown-legacy',
     sku: 'SS-CL-MAIN',
-    price: 12900,
+    price: 3000,
+    compareAtPrice: 4000,
     status: 'active',
     brand: 'Soulmate Scents',
     shortDescription: 'An opulent trail of regal Oud, smoky leather, and spice.',
@@ -80,7 +82,7 @@ const INITIAL_PRODUCTS = [
     },
     scentFamily: ['Royal Spiced Leather'],
     variants: [
-      { size: '50ml', price: 12900, sku: 'SS-CL-50', stock: 24, status: 'active' },
+      { size: '50ml', price: 3000, compareAtPrice: 4000, sku: 'SS-CL-50', stock: 24, status: 'active' },
     ],
     images: [{ url: '/images/perfumes/Crown Legacy_ Regal Golden Perfume Still Life.png', isPrimary: true, altText: 'Crown Legacy Eau de Parfum' }],
     seo: {
@@ -95,7 +97,8 @@ const INITIAL_PRODUCTS = [
     name: "Sultan's Veil",
     slug: 'sultans-veil',
     sku: 'SS-SV-MAIN',
-    price: 13200,
+    price: 3000,
+    compareAtPrice: 4000,
     status: 'active',
     brand: 'Soulmate Scents',
     shortDescription: 'Timeless oriental mystique wrapped in noble Oud and spices.',
@@ -110,7 +113,7 @@ const INITIAL_PRODUCTS = [
     },
     scentFamily: ['Oriental Woody Oud'],
     variants: [
-      { size: '50ml', price: 13200, sku: 'SS-SV-50', stock: 20, status: 'active' },
+      { size: '50ml', price: 3000, compareAtPrice: 4000, sku: 'SS-SV-50', stock: 20, status: 'active' },
     ],
     images: [{ url: '/images/perfumes/Sultan’s Veil by Lanternlight.png', isPrimary: true, altText: "Sultan's Veil Perfume" }],
     seo: {
@@ -124,7 +127,8 @@ const INITIAL_PRODUCTS = [
     name: 'Blue Horizon',
     slug: 'blue-horizon',
     sku: 'SS-BH-MAIN',
-    price: 10900,
+    price: 3000,
+    compareAtPrice: 4000,
     status: 'active',
     brand: 'Soulmate Scents',
     shortDescription: 'Dive into crisp, aquatic freshness for everyday wear.',
@@ -139,7 +143,7 @@ const INITIAL_PRODUCTS = [
     },
     scentFamily: ['Aquatic Fresh'],
     variants: [
-      { size: '50ml', price: 10900, sku: 'SS-BH-50', stock: 32, status: 'active' },
+      { size: '50ml', price: 3000, compareAtPrice: 4000, sku: 'SS-BH-50', stock: 32, status: 'active' },
     ],
     images: [{ url: '/images/perfumes/blue-horizon-luxury.jpg', isPrimary: true, altText: 'Blue Horizon Eau de Parfum' }],
     seo: {
@@ -154,7 +158,8 @@ const INITIAL_PRODUCTS = [
     name: 'Velvet Orchid',
     slug: 'velvet-orchid',
     sku: 'SS-VO-MAIN',
-    price: 11900,
+    price: 3000,
+    compareAtPrice: 4000,
     status: 'active',
     brand: 'Soulmate Scents',
     shortDescription: 'Chic, romantic, and effortlessly graceful from day to night.',
@@ -169,7 +174,7 @@ const INITIAL_PRODUCTS = [
     },
     scentFamily: ['Chypre Floral'],
     variants: [
-      { size: '50ml', price: 11900, sku: 'SS-VO-50', stock: 26, status: 'active' },
+      { size: '50ml', price: 3000, compareAtPrice: 4000, sku: 'SS-VO-50', stock: 26, status: 'active' },
     ],
     images: [{ url: '/images/perfumes/Velvet Orchid at Golden Hour.png', isPrimary: true, altText: 'Velvet Orchid Eau de Parfum' }],
     seo: {
@@ -184,7 +189,8 @@ const INITIAL_PRODUCTS = [
     name: 'Secret Garden',
     slug: 'secret-garden',
     sku: 'SS-SG-MAIN',
-    price: 11500,
+    price: 2400,
+    compareAtPrice: 3200,
     status: 'active',
     brand: 'Soulmate Scents',
     shortDescription: 'Exotic citrus meets tranquil florals and warm woody spice.',
@@ -199,7 +205,7 @@ const INITIAL_PRODUCTS = [
     },
     scentFamily: ['Fresh Floral Spice'],
     variants: [
-      { size: '50ml', price: 11500, sku: 'SS-SG-50', stock: 24, status: 'active' },
+      { size: '50ml', price: 2400, compareAtPrice: 3200, sku: 'SS-SG-50', stock: 24, status: 'active' },
     ],
     images: [{ url: '/images/perfumes/Secret Garden Perfume in Bloom.png', isPrimary: true, altText: 'Secret Garden Eau de Parfum' }],
     seo: {
@@ -214,7 +220,8 @@ const INITIAL_PRODUCTS = [
     name: 'Eternal Blaze',
     slug: 'eternal-blaze',
     sku: 'SS-EB-MAIN',
-    price: 12500,
+    price: 2400,
+    compareAtPrice: 3200,
     status: 'active',
     brand: 'Soulmate Scents',
     shortDescription: 'Ignite the night with cool mint and intoxicating vanilla.',
@@ -229,7 +236,7 @@ const INITIAL_PRODUCTS = [
     },
     scentFamily: ['Warm Amber Fougere'],
     variants: [
-      { size: '50ml', price: 12500, sku: 'SS-EB-50', stock: 22, status: 'active' },
+      { size: '50ml', price: 2400, compareAtPrice: 3200, sku: 'SS-EB-50', stock: 22, status: 'active' },
     ],
     images: [{ url: '/images/perfumes/Eternal Blaze Citrus Floral Fragrance.png', isPrimary: true, altText: 'Eternal Blaze Eau de Parfum' }],
     seo: {
@@ -244,7 +251,8 @@ const INITIAL_PRODUCTS = [
     name: 'Vivid Desire',
     slug: 'vivid-desire',
     sku: 'SS-VD-MAIN',
-    price: 11900,
+    price: 2400,
+    compareAtPrice: 3200,
     status: 'active',
     brand: 'Soulmate Scents',
     shortDescription: 'Charismatic, spicy, and unapologetically daring.',
@@ -259,7 +267,7 @@ const INITIAL_PRODUCTS = [
     },
     scentFamily: ['Spiced Woody Aromatic'],
     variants: [
-      { size: '50ml', price: 11900, sku: 'SS-VD-50', stock: 26, status: 'active' },
+      { size: '50ml', price: 2400, compareAtPrice: 3200, sku: 'SS-VD-50', stock: 26, status: 'active' },
     ],
     images: [{ url: '/images/perfumes/vivid-desire-still-life.png', isPrimary: true, altText: 'Vivid Desire Eau de Parfum' }],
     seo: {
@@ -274,7 +282,8 @@ const INITIAL_PRODUCTS = [
     name: 'Suroor',
     slug: 'suroor',
     sku: 'SS-SR-MAIN',
-    price: 12200,
+    price: 2400,
+    compareAtPrice: 3200,
     status: 'active',
     brand: 'Soulmate Scents',
     shortDescription: 'A mesmerizing bouquet of sweet fruits and delicate white florals.',
@@ -289,7 +298,7 @@ const INITIAL_PRODUCTS = [
     },
     scentFamily: ['Fruity Floral Gourmand'],
     variants: [
-      { size: '50ml', price: 12200, sku: 'SS-SR-50', stock: 28, status: 'active' },
+      { size: '50ml', price: 2400, compareAtPrice: 3200, sku: 'SS-SR-50', stock: 28, status: 'active' },
     ],
     images: [{ url: '/images/perfumes/suroor-still-life.png', isPrimary: true, altText: 'Suroor Eau de Parfum' }],
     seo: {
@@ -304,7 +313,8 @@ const INITIAL_PRODUCTS = [
     name: 'Gentle Man',
     slug: 'gentle-man',
     sku: 'SS-GM-MAIN',
-    price: 11800,
+    price: 2400,
+    compareAtPrice: 3200,
     status: 'active',
     brand: 'Soulmate Scents',
     shortDescription: 'Sparkling citrus and deep amber woods for the man of distinction.',
@@ -319,7 +329,7 @@ const INITIAL_PRODUCTS = [
     },
     scentFamily: ['Citrus Woody Amber'],
     variants: [
-      { size: '50ml', price: 11800, sku: 'SS-GM-50', stock: 22, status: 'active' },
+      { size: '50ml', price: 2400, compareAtPrice: 3200, sku: 'SS-GM-50', stock: 22, status: 'active' },
     ],
     images: [{ url: '/images/perfumes/gentle-man-still-life.png', isPrimary: true, altText: 'Gentle Man Eau de Parfum' }],
     seo: {
@@ -333,7 +343,8 @@ const INITIAL_PRODUCTS = [
     name: 'Dusk',
     slug: 'dusk',
     sku: 'SS-DK-MAIN',
-    price: 12500,
+    price: 2400,
+    compareAtPrice: 3200,
     status: 'active',
     brand: 'Soulmate Scents',
     shortDescription: 'Raw, untamed freshness that commands attention in any season.',
@@ -348,7 +359,7 @@ const INITIAL_PRODUCTS = [
     },
     scentFamily: ['Aromatic Fresh Spicy'],
     variants: [
-      { size: '50ml', price: 12500, sku: 'SS-DK-50', stock: 35, status: 'active' },
+      { size: '50ml', price: 2400, compareAtPrice: 3200, sku: 'SS-DK-50', stock: 35, status: 'active' },
     ],
     images: [{ url: '/images/perfumes/dusk-still-life.png', isPrimary: true, altText: 'Dusk Eau de Parfum' }],
     seo: {
@@ -363,7 +374,8 @@ const INITIAL_PRODUCTS = [
     name: 'Whispers Bloom',
     slug: 'whispers-bloom',
     sku: 'SS-WB-MAIN',
-    price: 11500,
+    price: 2400,
+    compareAtPrice: 3200,
     status: 'active',
     brand: 'Soulmate Scents',
     shortDescription: 'A playful, glamorous burst of exotic fruits and lush peony.',
@@ -378,7 +390,7 @@ const INITIAL_PRODUCTS = [
     },
     scentFamily: ['Fruity Floral Glamour'],
     variants: [
-      { size: '50ml', price: 11500, sku: 'SS-WB-50', stock: 26, status: 'active' },
+      { size: '50ml', price: 2400, compareAtPrice: 3200, sku: 'SS-WB-50', stock: 26, status: 'active' },
     ],
     images: [{ url: '/images/perfumes/Whispers Bloom Luxury Perfume Still Life.png', isPrimary: true, altText: 'Whispers Bloom Eau de Parfum' }],
     seo: {
@@ -393,7 +405,8 @@ const INITIAL_PRODUCTS = [
     name: 'Noble Ocean',
     slug: 'noble-ocean',
     sku: 'SS-NO-MAIN',
-    price: 13500,
+    price: 2400,
+    compareAtPrice: 3200,
     status: 'active',
     brand: 'Soulmate Scents',
     shortDescription: 'Radiant citrus and soothing black tea in a bottle of pure luxury.',
@@ -408,7 +421,7 @@ const INITIAL_PRODUCTS = [
     },
     scentFamily: ['Citrus Tea Woody'],
     variants: [
-      { size: '50ml', price: 13500, sku: 'SS-NO-50', stock: 18, status: 'active' },
+      { size: '50ml', price: 2400, compareAtPrice: 3200, sku: 'SS-NO-50', stock: 18, status: 'active' },
     ],
     images: [{ url: '/images/perfumes/noble-ocean-luxury.png', isPrimary: true, altText: 'Noble Ocean Eau de Parfum' }],
     seo: {
@@ -422,7 +435,8 @@ const INITIAL_PRODUCTS = [
     name: 'Pulse',
     slug: 'pulse',
     sku: 'SS-PL-MAIN',
-    price: 11200,
+    price: 2400,
+    compareAtPrice: 3200,
     status: 'active',
     brand: 'Soulmate Scents',
     shortDescription: 'An unstoppable rush of icy-fresh fruits and warm amber.',
@@ -437,7 +451,7 @@ const INITIAL_PRODUCTS = [
     },
     scentFamily: ['Fresh Aquatic Sweet'],
     variants: [
-      { size: '50ml', price: 11200, sku: 'SS-PL-50', stock: 25, status: 'active' },
+      { size: '50ml', price: 2400, compareAtPrice: 3200, sku: 'SS-PL-50', stock: 25, status: 'active' },
     ],
     images: [{ url: '/images/perfumes/pulse-luxury.jpg', isPrimary: true, altText: 'Pulse Eau de Parfum' }],
     seo: {
@@ -452,7 +466,8 @@ const INITIAL_PRODUCTS = [
     name: 'Infinite Boss',
     slug: 'infinite-boss',
     sku: 'SS-IB-MAIN',
-    price: 12500,
+    price: 2400,
+    compareAtPrice: 3200,
     status: 'active',
     brand: 'Soulmate Scents',
     shortDescription: 'Crisp apple and warm cinnamon crafted for the modern achiever.',
@@ -467,7 +482,7 @@ const INITIAL_PRODUCTS = [
     },
     scentFamily: ['Spiced Woody Classic'],
     variants: [
-      { size: '50ml', price: 12500, sku: 'SS-IB-50', stock: 22, status: 'active' },
+      { size: '50ml', price: 2400, compareAtPrice: 3200, sku: 'SS-IB-50', stock: 22, status: 'active' },
     ],
     images: [{ url: '/images/perfumes/Infinite Boss in Golden Stone Light.png', isPrimary: true, altText: 'Infinite Boss Eau de Parfum' }],
     seo: {
