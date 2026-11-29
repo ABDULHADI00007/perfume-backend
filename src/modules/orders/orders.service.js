@@ -229,16 +229,11 @@ class OrdersService {
 
     // 3. Server-side Shipping (Complimentary Free Delivery nationwide) and Tax calculations
     const calculatedShippingFee = 0;
-
-    let calculatedTax = 0;
-    if (settings?.tax?.enabled && settings?.tax?.rate) {
-      calculatedTax = Math.round(((calculatedSubtotal - calculatedDiscount) * (settings.tax.rate / 100)) * 100) / 100;
-      if (calculatedTax < 0) calculatedTax = 0;
-    }
+    const calculatedTax = 0;
 
     const calculatedTotal = Math.max(
       0,
-      Math.round((calculatedSubtotal - calculatedDiscount + calculatedShippingFee + calculatedTax) * 100) / 100
+      Math.round((calculatedSubtotal - calculatedDiscount + calculatedShippingFee) * 100) / 100
     );
 
     // 4. Generate unique order number
