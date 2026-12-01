@@ -20,7 +20,7 @@ class AdminService {
         {
           $match: {
             paymentStatus: 'paid',
-            orderStatus: { $nin: ['cancelled', 'payment_rejected', 'refunded'] },
+            orderStatus: { $nin: ['cancelled', 'payment_rejected', 'refunded', 'returned'] },
           },
         },
         {
@@ -34,7 +34,7 @@ class AdminService {
           },
         },
       ]),
-      Order.countDocuments({ orderStatus: { $nin: ['cancelled', 'payment_rejected'] } }),
+      Order.countDocuments({ orderStatus: { $nin: ['cancelled', 'payment_rejected', 'returned'] } }),
       Customer.countDocuments(),
       Product.countDocuments({ status: { $ne: 'archived' } }),
     ]);

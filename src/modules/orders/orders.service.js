@@ -15,14 +15,15 @@ const { escapeRegex } = require('../../utils/sanitize');
 
 // Allowed status lifecycle transition map
 const ALLOWED_STATUS_TRANSITIONS = {
-  pending: ['awaiting_payment_verification', 'confirmed', 'processing', 'shipped', 'delivered', 'completed', 'cancelled', 'payment_rejected'],
-  awaiting_payment_verification: ['pending', 'confirmed', 'processing', 'shipped', 'delivered', 'completed', 'payment_rejected', 'cancelled'],
-  confirmed: ['pending', 'processing', 'shipped', 'delivered', 'completed', 'cancelled'],
-  processing: ['pending', 'confirmed', 'shipped', 'delivered', 'completed', 'cancelled'],
-  shipped: ['pending', 'confirmed', 'delivered', 'completed', 'cancelled'],
-  delivered: ['pending', 'confirmed', 'completed', 'refunded', 'cancelled'],
+  pending: ['awaiting_payment_verification', 'confirmed', 'processing', 'shipped', 'delivered', 'completed', 'returned', 'cancelled', 'payment_rejected'],
+  awaiting_payment_verification: ['pending', 'confirmed', 'processing', 'shipped', 'delivered', 'completed', 'returned', 'payment_rejected', 'cancelled'],
+  confirmed: ['pending', 'processing', 'shipped', 'delivered', 'completed', 'returned', 'cancelled'],
+  processing: ['pending', 'confirmed', 'shipped', 'delivered', 'completed', 'returned', 'cancelled'],
+  shipped: ['pending', 'confirmed', 'delivered', 'completed', 'returned', 'cancelled'],
+  delivered: ['pending', 'confirmed', 'completed', 'returned', 'refunded', 'cancelled'],
+  returned: ['pending', 'confirmed', 'delivered', 'completed', 'refunded', 'cancelled'],
   cancelled: ['pending', 'confirmed', 'delivered'],
-  completed: [],
+  completed: ['returned'],
   payment_rejected: ['pending', 'confirmed', 'cancelled'],
   refunded: [],
 };

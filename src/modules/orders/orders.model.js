@@ -187,6 +187,7 @@ const orderSchema = new mongoose.Schema(
         'shipped',
         'delivered',
         'completed',
+        'returned',
         'cancelled',
         'refunded',
         'payment_rejected',
